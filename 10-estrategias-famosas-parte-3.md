@@ -1,3 +1,6 @@
+La ausencia de estrategias que generaron el colapso económico de 2008
+
+
 1. La Falta de Regulación del Mercado de Hipotecas Subprime
 La crisis de 2008 comenzó en gran medida debido a la falta de regulación en el mercado de hipotecas subprime. Los bancos, en su afán de maximizar las ganancias, otorgaron préstamos de alto riesgo a prestatarios con baja solvencia crediticia. Aunque la estrategia parecía rentable a corto plazo, la ausencia de controles apropiados sobre la calidad de los préstamos fue una de las principales causas del colapso del mercado inmobiliario y, por ende, de la crisis financiera global.
 
