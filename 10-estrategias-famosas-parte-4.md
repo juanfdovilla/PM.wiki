@@ -30,6 +30,4 @@ Aunque las estrategias nacionales fueron importantes, la lucha contra la corrupc
 10. Reforma Integral del Sistema Político
 Finalmente, la mayor estrategia que jamás se implementó de manera eficaz fue la reforma integral de los sistemas políticos. Muchos gobiernos se centraron más en el mantenimiento de estructuras de poder que en garantizar la transparencia y el buen gobierno. La corrupción se arraigó porque los sistemas políticos permitieron el clientelismo, el nepotismo y la compra de votos, sin una reforma profunda. Si se hubiera implementado una reforma política que eliminara las estructuras de poder corruptas, limitara la influencia del dinero en la política y promoviera la participación ciudadana en la toma de decisiones, muchos de los problemas que dieron origen a la crisis de corrupción habrían sido evitados.
 
-Conclusión
-
 Estas estrategias, que nunca fueron implementadas adecuadamente, ofrecen valiosas lecciones sobre la lucha contra la corrupción. En lugar de centrarse solo en medidas reactivas, los países deben adoptar enfoques proactivos e integrales que promuevan la transparencia, la justicia y la participación cívica. La crisis de corrupción que afectó a muchos países globalmente subraya la necesidad de un cambio estructural en la política, la economía y la sociedad para prevenir que situaciones similares se repitan en el futuro.
