@@ -1,4 +1,4 @@
-1. La Máquina de Turing para Romper los Códigos Rusos durante la Segunda Guerra Mundial
+1. La Máquina de Turing para Romper los Códigos durante la Segunda Guerra Mundial
 La máquina de Turing, diseñada por Alan Turing, fue una de las estrategias de espionaje más cruciales de la historia. Su creación fue vital para descifrar los códigos de la máquina Enigma utilizada por los nazis durante la Segunda Guerra Mundial. El trabajo de Turing permitió a los aliados interceptar y descifrar mensajes secretos alemanes, lo que les dio una ventaja estratégica y ayudó a acortar la guerra. La máquina de Turing es considerada una de las primeras computadoras y marcó un hito en el desarrollo de la criptografía y el espionaje moderno.
 
 2. La Operación Enigma y el Código Ultra
