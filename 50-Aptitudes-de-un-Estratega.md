@@ -1,4 +1,4 @@
-## 50 Aptitudes de un Estratega (Cada una mejor que la anterior)
+## 50 Aptitudes de un Estratega
 
 1. **Capacidad de análisis**: Ser capaz de descomponer un problema en partes más pequeñas.
 2. **Pensamiento lógico**: Utilizar razonamiento estructurado para resolver problemas.
